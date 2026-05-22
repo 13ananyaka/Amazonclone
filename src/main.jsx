@@ -31,6 +31,11 @@ function App() {
       {/* NAVBAR */}
       <div className="navbar">
         <div className="nav-left">
+          <div className="menu-toggle">
+            <span className="menu-icon">☰</span>
+            <span>All</span>
+          </div>
+
           <div className="logo">
             <img
               src="https://pngimg.com/d/amazon_PNG11.png"
@@ -75,7 +80,6 @@ function App() {
 
       {/* SECOND NAVBAR */}
       <div className="sub-navbar">
-        <span>☰ All</span>
         <span>Today's Deals</span>
         <span>Customer Service</span>
         <span>Registry</span>

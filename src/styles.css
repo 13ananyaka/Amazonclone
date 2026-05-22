@@ -36,6 +36,19 @@ body {
   gap: 20px;
 }
 
+.menu-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.menu-icon {
+  font-size: 18px;
+}
+
 .logo img {
   width: 100px;
   object-fit: contain;
@@ -135,11 +148,15 @@ body {
 
   padding: 0 20px;
 
-  font-size: 14px;
+  font-size: 13px;
+  font-weight: normal;
+  color: rgba(255, 255, 255, 0.92);
 }
 
 .sub-navbar span {
   cursor: pointer;
+  font-weight: normal;
+  color: rgba(255, 255, 255, 0.92);
 }
 
 /* HERO BANNER */
